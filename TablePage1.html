@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello New Web</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        .container {
+            height: 800px;
+            width: 100%;
+            background-color: rgb(222, 218, 226)
+        }
+
+        .navbar {
+            height: 70px;
+            width: 100%;
+            background-color: rgb(193, 176, 209);
+            display: flex;
+            justify-content: space-between;
+            
+        }
+
+        .navbar button {
+            height: 40px;
+            width: 150px;
+            padding: 10px;
+            margin-right: 10px;
+            margin-top: 15px;
+            justify-content: center;
+            border-radius: 5px;
+            background-color: rgb(130, 7, 196);
+            color: white;
+            border: none;
+        }
+
+        .Tb {
+            height: 500px;
+            width: 100%;
+            background-color: white;
+            border-collapse: collapse;
+        }
+
+        .Tb tr {
+            padding: 8px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+            height: 100px;
+        }
+
+        .Tb tr:nth-child(even) {
+            background-color: rgb(222, 217, 227)
+        }
+
+        .profile {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .profile div {
+            text-align: start;
+        }
+
+        .profile img {
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        tr:hover {
+            background-color: lightpink !important;
+        }
+        .navbar h2{
+            margin-left:150px;
+            text-align:center;
+            margin-top:15px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <h2>Employees</h2>
+            <button>View Subcription</button>
+        </div>
+        <table class="Tb">
+            <tr>
+                <th>Name</th>
+                <th>Email id</th>
+                <th>Age</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Position</th>
+                <th>Team</th>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://www.shutterstock.com/image-photo/passport-photo-portrait-woman-on-260nw-2445591577.jpg"
+                        alt="">
+                    <div>
+                        <p>Assaithambi Rajendra</p>
+                        <p>online</p>
+                    </div>
+                </td>
+                <td>45</td>
+                <td>30</td>
+                <td>assai123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Web Developer</td>
+                <td>Development</td>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://www.shutterstock.com/image-photo/passport-photo-portrait-woman-on-260nw-2445591577.jpg"
+                        alt="">
+                    <div>
+                        <p>Ansar Basa</p>
+                        <p>online</p>
+                    </div>
+                </td>
+                <td>52</td>
+                <td>25</td>
+                <td>ansar123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Digital Marketing</td>
+                <td>Digital Marketing</td>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://files.idyllic.app/files/static/3967880?width=256&optimizer=image"
+                        alt="">
+                    <div>
+                        <p>Dhana Madhi</p>
+                        <p>online</p>
+                    </div>
+                <td>36</td>
+                <td>30</td>
+                <td>dhana123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Digital Marketing</td>
+                <td>Digital Marketing</td>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://www.shutterstock.com/image-photo/passport-photo-portrait-woman-on-260nw-2445591577.jpg"
+                        alt="">
+                    <div>
+                        <p>Muthulashmi M</p>
+                        <p>online</p>
+                    </div>
+                <td>96</td>
+                <td>26</td>
+                <td>muthu123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Web Developer</td>
+                <td>Development</td>
+            </tr>
+            <tr>
+               <td class="profile">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQxGPbzrh0X6445lDKwSL7mns72XpP-_9gng&s"
+                        alt="">
+                    <div>
+                        <p>Pop Deneil M</p>
+                        <p>online</p>
+                    </div>
+                <td>23</td>
+                <td>27</td>
+                <td>danii123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Graphic Gge</td>
+                <td>Development</td>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7yiehcI7J0wezhuTF51sfE-LkGqlWIvLUZg&s"
+                        alt="">
+                    <div>
+                        <p>Assaithambi Rajendra</p>
+                        <p>online</p>
+                    </div>
+                <td>45</td>
+                <td>30</td>
+                <td>assai123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Web Developer</td>
+                <td>Development</td>
+            </tr>
+            <tr>
+               <td class="profile">
+                    <img src="https://i.pinimg.com/736x/80/e4/0e/80e40e21f3faa7a7437de07690e1a46d.jpg"
+                        alt="">
+                    <div>
+                        <p>Ansar Basha</p>
+                        <p>online</p>
+                    </div>
+                <td>45</td>
+                <td>30</td>
+                <td>assai123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Web Developer</td>
+                <td>Development</td>
+            </tr>
+            <tr>
+                <td class="profile">
+                    <img src="https://www.shutterstock.com/image-photo/passport-photo-portrait-woman-on-260nw-2438031869.jpg"
+                        alt="">
+                    <div>
+                        <p>Ansar Bsha</p>
+                        <p>online</p>
+                    </div>
+                <td>45</td>
+                <td>30</td>
+                <td>assai123@gmail.com</td>
+                <td>9874563210</td>
+                <td>Web Developer</td>
+                <td>Development</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>
